@@ -15,7 +15,7 @@ export default function Navbar({ logo, ctaLabel, accentColor, locale, onCta }: N
   const pathname = usePathname();
 
   function localeHref(newLocale: string) {
-    return pathname.replace(`/${locale}/`, `/${newLocale}/`);
+    return `/${newLocale}`;
   }
 
   return (
