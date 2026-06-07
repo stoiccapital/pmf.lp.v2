@@ -1,0 +1,135 @@
+{
+  "slug": "planning-routes",
+  "locale": "en",
+  "accentColor": "#000000",
+  "bookingUrl": "https://cal.com/fahrly",
+  "seo": {
+    "title": "Route Planning Software for Last Mile Delivery — Fahrly",
+    "description": "Optimise every driver route automatically. More stops, shorter trips, more revenue — for delivery businesses with 20–100 drivers."
+  },
+  "navbar": {
+    "logo": "Fahrly",
+    "ctaLabel": "Book a call"
+  },
+  "hero": {
+    "headline": "More deliveries. Less time. Without adding drivers.",
+    "subhead": "For last mile delivery owners with 20–100 drivers who are losing money to inefficient routes.",
+    "ctaLabel": "Book a call"
+  },
+  "problemSolution": {
+    "pains": [
+      "Our drivers take forever on routes that should take half the time.",
+      "I have no idea if my drivers are actually performing or just driving around.",
+      "Finding reliable drivers is a nightmare — and the ones I have are always running late."
+    ],
+    "solution": "Fahrly optimises every route automatically — so your drivers hit more stops in less time, and you earn more without hiring more."
+  },
+  "pricing": {
+    "headline": "Simple pricing. No surprises.",
+    "tiers": [
+      {
+        "name": "Basics",
+        "price": "49 €",
+        "period": "/month",
+        "description": "For small delivery operations with up to 20 drivers.",
+        "features": [
+          "Up to 20 drivers",
+          "Automatic route optimisation",
+          "Daily stop reports",
+          "Driver app included"
+        ],
+        "ctaLabel": "Book a call",
+        "highlighted": false
+      },
+      {
+        "name": "Business",
+        "price": "149 €",
+        "period": "/month",
+        "description": "For growing delivery businesses with up to 50 drivers.",
+        "features": [
+          "Up to 50 drivers",
+          "Everything in Basics",
+          "Real-time route adjustments",
+          "Performance dashboard",
+          "Priority support"
+        ],
+        "ctaLabel": "Book a call",
+        "highlighted": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "400 €",
+        "period": "/month",
+        "description": "For large operations running up to 100 drivers.",
+        "features": [
+          "Up to 100 drivers",
+          "Everything in Business",
+          "API & integrations",
+          "Dedicated account manager",
+          "Custom reporting"
+        ],
+        "ctaLabel": "Book a call",
+        "highlighted": false
+      }
+    ]
+  },
+  "finalCta": {
+    "headline": "Ready to see it in action?",
+    "ctaLabel": "Book a call"
+  },
+  "dashboard": {
+    "topbar": {
+      "logo": "Fahrly",
+      "userInitials": "MK"
+    },
+    "sidebar": {
+      "items": [
+        { "icon": "LayoutDashboard", "label": "Overview", "active": true },
+        { "icon": "MapPin", "label": "Routes", "active": false },
+        { "icon": "Truck", "label": "Drivers", "active": false },
+        { "icon": "BarChart2", "label": "Reports", "active": false },
+        { "icon": "Settings", "label": "Settings", "active": false }
+      ]
+    },
+    "cards": [
+      { "label": "Stops Today", "value": "1.247", "delta": "+12 %", "deltaPositive": true },
+      { "label": "On-Time Rate", "value": "94 %", "delta": "+3 %", "deltaPositive": true },
+      { "label": "Avg. Route", "value": "3,2 h", "delta": "-0,4 h", "deltaPositive": true }
+    ],
+    "chart": {
+      "title": "Stops completed per month",
+      "type": "bar",
+      "data": [
+        { "label": "Jan", "value": 18200 },
+        { "label": "Feb", "value": 17400 },
+        { "label": "Mar", "value": 19800 },
+        { "label": "Apr", "value": 21000 },
+        { "label": "May", "value": 22400 },
+        { "label": "Jun", "value": 23100 },
+        { "label": "Jul", "value": 24800 },
+        { "label": "Aug", "value": 24200 },
+        { "label": "Sep", "value": 23600 },
+        { "label": "Oct", "value": 25100 },
+        { "label": "Nov", "value": 26800 },
+        { "label": "Dec", "value": 28400 }
+      ]
+    },
+    "table": {
+      "columns": ["Driver", "Route", "Stops", "Duration", "Status"],
+      "rows": [
+        ["Klaus M.", "R-001", "28", "3,2 h", "Active"],
+        ["Sarah K.", "R-002", "31", "4,1 h", "Active"],
+        ["Tom B.", "R-003", "19", "2,8 h", "In depot"],
+        ["Jana W.", "R-004", "34", "4,5 h", "Active"],
+        ["Peter S.", "R-005", "22", "3,0 h", "Active"],
+        ["Lisa M.", "R-006", "27", "3,7 h", "In depot"],
+        ["Hans F.", "R-007", "31", "4,2 h", "Active"],
+        ["Maria L.", "R-008", "18", "2,5 h", "In depot"],
+        ["Ben H.", "R-009", "29", "3,9 h", "Active"],
+        ["Anna K.", "R-010", "33", "4,4 h", "Active"],
+        ["Max R.", "R-011", "21", "2,9 h", "In depot"],
+        ["Emma S.", "R-012", "26", "3,5 h", "Active"]
+      ]
+    }
+  }
+}
